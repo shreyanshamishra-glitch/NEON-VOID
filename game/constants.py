@@ -1,0 +1,26 @@
+"""Screen layout, colors, and shared tuning values."""
+
+SCREEN_WIDTH = 960
+SCREEN_HEIGHT = 640
+FPS = 60
+TITLE = "NEON VOID"
+
+# Neon palette
+BG_DARK = (8, 6, 24)
+BG_MID = (14, 10, 40)
+NEON_CYAN = (0, 255, 255)
+NEON_MAGENTA = (255, 0, 180)
+NEON_GREEN = (57, 255, 120)
+NEON_ORANGE = (255, 140, 40)
+NEON_YELLOW = (255, 230, 80)
+NEON_RED = (255, 60, 90)
+NEON_PURPLE = (160, 80, 255)
+WHITE = (240, 245, 255)
+GRAY = (120, 130, 160)
+
+PLAYER_SPEED = 6
+PLAYER_FIRE_COOLDOWN = 0.18
+PLAYER_MAX_HEALTH = 3
+BULLET_SPEED = 14
+
+COIN_SAVE_FILE = "save_data.json"

@@ -1,0 +1,3 @@
+# Use pygame-ce on Python 3.14+ (drop-in replacement; imports as `pygame`).
+# On Python 3.11–3.13 you can use either: pip install pygame-ce  OR  pip install pygame
+pygame-ce>=2.5.0

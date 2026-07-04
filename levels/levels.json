@@ -1,0 +1,138 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "Neon Outpost",
+      "description": "Scout drones breach the outer rim.",
+      "enemy_speed_mult": 1.0,
+      "enemy_health_mult": 1.0,
+      "star_count": 100,
+      "accent_color": [0, 255, 255],
+      "reward_coins": 20,
+      "waves": [
+        {
+          "delay": 0.5,
+          "enemies": [{ "type": "scout", "count": 5, "pattern": "line", "offset_y": 70 }]
+        },
+        {
+          "delay": 1.0,
+          "enemies": [{ "type": "scout", "count": 6, "pattern": "grid", "offset_y": 60 }]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Magenta Belt",
+      "description": "Hostile drones deploy in formation.",
+      "enemy_speed_mult": 1.1,
+      "enemy_health_mult": 1.0,
+      "star_count": 110,
+      "accent_color": [255, 0, 180],
+      "reward_coins": 30,
+      "waves": [
+        {
+          "delay": 0.5,
+          "enemies": [
+            { "type": "scout", "count": 4, "pattern": "v_formation", "offset_y": 65 },
+            { "type": "drone", "count": 2, "pattern": "line", "offset_y": 130 }
+          ]
+        },
+        {
+          "delay": 1.2,
+          "enemies": [{ "type": "drone", "count": 5, "pattern": "grid", "offset_y": 75 }]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Solar Flare",
+      "description": "Strikers hit at high velocity.",
+      "enemy_speed_mult": 1.25,
+      "enemy_health_mult": 1.1,
+      "star_count": 130,
+      "accent_color": [255, 140, 40],
+      "reward_coins": 40,
+      "waves": [
+        {
+          "delay": 0.5,
+          "enemies": [{ "type": "striker", "count": 4, "pattern": "line", "offset_y": 80 }]
+        },
+        {
+          "delay": 1.0,
+          "enemies": [
+            { "type": "drone", "count": 3, "pattern": "diamond", "offset_y": 60 },
+            { "type": "striker", "count": 3, "pattern": "line", "offset_y": 140 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Void Gate",
+      "description": "Titans block the jump corridor.",
+      "enemy_speed_mult": 1.0,
+      "enemy_health_mult": 1.2,
+      "star_count": 140,
+      "accent_color": [160, 80, 255],
+      "reward_coins": 55,
+      "waves": [
+        {
+          "delay": 0.8,
+          "enemies": [{ "type": "titan", "count": 2, "pattern": "line", "offset_y": 90 }]
+        },
+        {
+          "delay": 1.5,
+          "enemies": [
+            { "type": "striker", "count": 4, "pattern": "grid", "offset_y": 65 },
+            { "type": "titan", "count": 1, "pattern": "line", "offset_y": 150 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Core Reactor",
+      "description": "The hive mind awakens.",
+      "boss": true,
+      "enemy_speed_mult": 0.9,
+      "enemy_health_mult": 1.3,
+      "star_count": 160,
+      "accent_color": [255, 230, 80],
+      "reward_coins": 100,
+      "waves": [
+        {
+          "delay": 1.0,
+          "enemies": [{ "type": "drone", "count": 6, "pattern": "grid", "offset_y": 70 }]
+        },
+        {
+          "delay": 2.0,
+          "enemies": [{ "type": "boss", "count": 1, "pattern": "line", "offset_y": 100 }]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Dark Sector",
+      "description": "Premium sector — unlock via shop.",
+      "premium": true,
+      "enemy_speed_mult": 1.35,
+      "enemy_health_mult": 1.4,
+      "star_count": 180,
+      "accent_color": [255, 60, 90],
+      "reward_coins": 80,
+      "waves": [
+        {
+          "delay": 0.5,
+          "enemies": [{ "type": "striker", "count": 6, "pattern": "v_formation", "offset_y": 70 }]
+        },
+        {
+          "delay": 1.0,
+          "enemies": [
+            { "type": "titan", "count": 2, "pattern": "line", "offset_y": 100 },
+            { "type": "boss", "count": 1, "pattern": "line", "offset_y": 180 }
+          ]
+        }
+      ]
+    }
+  ]
+}

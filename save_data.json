@@ -1,0 +1,12 @@
+{
+  "coins": 20,
+  "unlocked_level": 2,
+  "premium_unlocked": false,
+  "levels_completed": [
+    1
+  ],
+  "high_scores": {
+    "1": 600
+  },
+  "continue_tokens": 1
+}
